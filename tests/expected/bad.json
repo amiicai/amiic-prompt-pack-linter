@@ -1,0 +1,115 @@
+{
+  "version": "1.0.0",
+  "files_checked": 16,
+  "summary": {
+    "errors": 10,
+    "warnings": 5
+  },
+  "findings": [
+    {
+      "file": "binary.md",
+      "line": 1,
+      "rule": "not-utf8",
+      "severity": "error",
+      "message": "The file is not valid UTF-8."
+    },
+    {
+      "file": "blank.txt",
+      "line": 1,
+      "rule": "empty-file",
+      "severity": "error",
+      "message": "The file is empty."
+    },
+    {
+      "file": "case.md",
+      "line": 1,
+      "rule": "placeholder-case-mismatch",
+      "severity": "warning",
+      "message": "Same placeholder spelled differently: Topic, topic."
+    },
+    {
+      "file": "dup-a.txt",
+      "line": 1,
+      "rule": "duplicate-name",
+      "severity": "warning",
+      "message": "Same name as dup-a.md apart from case or extension."
+    },
+    {
+      "file": "dup-b.txt",
+      "line": 1,
+      "rule": "duplicate-content",
+      "severity": "error",
+      "message": "Same content as dup-a.md."
+    },
+    {
+      "file": "empty-ph.md",
+      "line": 1,
+      "rule": "empty-placeholder",
+      "severity": "error",
+      "message": "An empty [] placeholder."
+    },
+    {
+      "file": "empty-ph.md",
+      "line": 1,
+      "rule": "empty-placeholder",
+      "severity": "error",
+      "message": "An empty {{}} placeholder."
+    },
+    {
+      "file": "empty.md",
+      "line": 1,
+      "rule": "empty-file",
+      "severity": "error",
+      "message": "The file is empty."
+    },
+    {
+      "file": "fence.md",
+      "line": 1,
+      "rule": "unclosed-code-fence",
+      "severity": "error",
+      "message": "A code fence is opened but never closed."
+    },
+    {
+      "file": "mixed.md",
+      "line": 1,
+      "rule": "mixed-placeholder-style",
+      "severity": "warning",
+      "message": "Uses both [name] and {{name}} placeholders."
+    },
+    {
+      "file": "short.md",
+      "line": 1,
+      "rule": "too-short",
+      "severity": "warning",
+      "message": "Under 20 characters. Is it a real prompt?"
+    },
+    {
+      "file": "stray-close.md",
+      "line": 1,
+      "rule": "unclosed-placeholder",
+      "severity": "error",
+      "message": "A closing ] has no opening [."
+    },
+    {
+      "file": "todo.md",
+      "line": 1,
+      "rule": "todo-marker",
+      "severity": "warning",
+      "message": "Contains a TODO, FIXME, XXX or lorem ipsum marker."
+    },
+    {
+      "file": "unclosed-curly.md",
+      "line": 1,
+      "rule": "unclosed-placeholder",
+      "severity": "error",
+      "message": "A {{ is never closed."
+    },
+    {
+      "file": "unclosed-square.md",
+      "line": 1,
+      "rule": "unclosed-placeholder",
+      "severity": "error",
+      "message": "A [ is never closed."
+    }
+  ]
+}

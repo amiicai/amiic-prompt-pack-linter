@@ -1,0 +1,16 @@
+binary.md:1  error  not-utf8  The file is not valid UTF-8.
+blank.txt:1  error  empty-file  The file is empty.
+case.md:1  warning  placeholder-case-mismatch  Same placeholder spelled differently: Topic, topic.
+dup-a.txt:1  warning  duplicate-name  Same name as dup-a.md apart from case or extension.
+dup-b.txt:1  error  duplicate-content  Same content as dup-a.md.
+empty-ph.md:1  error  empty-placeholder  An empty [] placeholder.
+empty-ph.md:1  error  empty-placeholder  An empty {{}} placeholder.
+empty.md:1  error  empty-file  The file is empty.
+fence.md:1  error  unclosed-code-fence  A code fence is opened but never closed.
+mixed.md:1  warning  mixed-placeholder-style  Uses both [name] and {{name}} placeholders.
+short.md:1  warning  too-short  Under 20 characters. Is it a real prompt?
+stray-close.md:1  error  unclosed-placeholder  A closing ] has no opening [.
+todo.md:1  warning  todo-marker  Contains a TODO, FIXME, XXX or lorem ipsum marker.
+unclosed-curly.md:1  error  unclosed-placeholder  A {{ is never closed.
+unclosed-square.md:1  error  unclosed-placeholder  A [ is never closed.
+Checked 16 files: 10 errors, 5 warnings.
