@@ -23,6 +23,8 @@ def write(d, name, data):
 
 class Golden(unittest.TestCase):
     def test_golden(self):
+        # An empty file cannot be stored by GitHub's web upload, so the fixture is made here.
+        open(os.path.join(HERE, "fixtures", "bad", "empty.md"), "wb").close()
         for name, cmd in IMPLS.items():
             for d, code in (("good", 0), ("bad", 1)):
                 fx = os.path.join(HERE, "fixtures", d)
